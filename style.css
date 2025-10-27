@@ -12,3 +12,25 @@ h1{
 h2{
     color: brown;
 }
+
+@media (max-width: 600px) {
+    body {
+        background-color: rgb(176, 206, 130); /* leve variação opcional */
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    img {
+        width: 80%;        /* diminui a largura proporcionalmente */
+        max-width: 250px;  /* limite fixo para não ficar gigante */
+        height: auto;
+        border-radius: 10px;
+    }
+}
